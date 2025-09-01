@@ -1,0 +1,16 @@
+{
+  "name": "tcp-proxy",
+  "private": true,
+  "scripts": {
+    "dev": "bun run src/main.ts --watch"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "net": "^1.0.2"
+  }
+}
